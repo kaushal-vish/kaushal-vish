@@ -1,79 +1,89 @@
-Create a premium, modern and futuristic GitHub profile README design inspired by professional developer portfolios.
+Act as a world-class frontend designer, creative developer, GitHub profile specialist, and motion designer.
 
-**My Name:** Kaushal Kumar  
-**GitHub Username:** Kaushal-Kumar  
-**Education:** B.Tech Computer Science Engineering  
-**Role:** Software Developer | AI/ML Enthusiast | Tech Explorer
+Build an extremely premium, futuristic, animated GitHub Profile README.md for:
 
-### 1. Overall Design
-- Dark GitHub-inspired theme.
-- Black/charcoal background.
-- Neon blue and cyan glowing borders.
-- Modern, minimal, futuristic developer aesthetic.
-- Professional typography and clean spacing.
-- High-quality visuals with a premium UI appearance.
+Name: Kaushal Vishwakarma
+Username: kaushal-vish
+Role: BTech Computer Science Engineering Student
+College: Symbiosis Institute of Technology, Nagpur
+Location: India
 
-### 2. Left Profile Sidebar
-Include:
-- Large circular developer profile picture with neon-blue glowing border.
-- Name: Kaushal Kumar.
-- Username: Kaushal-Kumar.
-- Edit Profile button.
-- Followers and following statistics.
-- Location: India.
-- GitHub profile link.
-- Achievement badges with attractive icons.
+My interests:
 
-### 3. Main README Section
-Create a large README panel containing:
+- Python Development
+- Data Structures & Algorithms
+- LeetCode Problem Solving
+- Full Stack Development
+- Artificial Intelligence & Machine Learning
 
-**Heading:** Hi, I'm Kaushal Kumar 👋
+TECH STACK:
+Python, C, Java, JavaScript, React, HTML, CSS, Node.js, Express.js, MongoDB, PostgreSQL, Git and GitHub.
 
-**Subtitle:** Software Developer | B.Tech CSE | Tech Enthusiast
+DESIGN DIRECTION:
 
-Include a futuristic digital line-art portrait of a developer wearing glasses, using blue neon ASCII-inspired or holographic effects.
+Create a futuristic developer command-center aesthetic.
 
-### 4. About Me
-Add a stylish card containing:
+Color palette:
 
-"I'm a passionate Computer Science student who loves building innovative projects, exploring emerging technologies, learning AI/ML, and solving real-world problems through code."
+- Background: Almost black (#080810)
+- Primary: Neon purple (#A855F7)
+- Secondary: Electric blue (#38BDF8)
+- Accent: Cyan (#22D3EE)
+- Text: White and soft gray
 
-### 5. Tech Stack
-Display attractive glowing technology badges:
-- C++
-- Python
-- Java
-- JavaScript
-- React
-- Node.js
-- Arduino
-- ESP32
-- Machine Learning
-- Web Development
+MANDATORY ANIMATED ELEMENTS:
 
-### 6. Projects Section
-Create a professional project card section with icons and links for:
-- Smart Medicine Box
-- WeatherCast AI
-- Machine Learning Projects
-- Web Development Projects
+1. Large futuristic animated SVG hero banner.
+2. Animated typing SVG showing:
+   - Python Developer
+   - Full Stack Developer
+   - DSA Enthusiast
+   - AI/ML Explorer
+3. Animated glowing divider lines.
+4. Moving gradient-style visual elements where supported.
+5. Animated GitHub contribution snake.
+6. GitHub contribution streak statistics.
+7. GitHub stats cards.
+8. Animated profile visitor counter.
+9. Technology stack icons with attractive grouping.
+10. Dynamic project showcase with repository links.
+11. Animated footer with a coding quote.
 
-### 7. GitHub Statistics
-Add a bottom dashboard containing:
-- GitHub contribution graph.
-- Total repositories.
-- Followers.
-- Stars.
-- Following.
-- Contribution activity heatmap.
+PROFILE SECTIONS:
 
-### 8. Final Visual Requirements
-- Maintain a balanced two-column layout.
-- Left side should contain the profile information.
-- Right side should contain the README content.
-- Use glowing cyan dividers and subtle blue gradients.
-- Make the design look like a real premium GitHub profile.
-- Avoid excessive decorations and unnecessary text.
-- Ensure all elements are aligned and visually consistent.
+- Hero introduction
+- About Me
+- Current Focus
+- Tech Arsenal
+- Featured Projects
+- GitHub Statistics
+- Contribution Activity
+- LeetCode Journey
+- Connect With Me
 
-**Important:** Create an ultra-high-quality, realistic desktop screenshot/mockup of a GitHub profile page. Use a 16:9 aspect ratio, sharp text, professional UI design, and a dark futuristic developer aesthetic.
+ADVANCED DESIGN REQUIREMENTS:
+
+- Make the layout visually rich but not cluttered.
+- Use custom SVG assets where appropriate.
+- Use working image and badge URLs.
+- Use animated GIFs or SVGs only where supported by GitHub.
+- Use consistent spacing and alignment.
+- Make all links clickable.
+- Use meaningful alt text.
+- Ensure compatibility with GitHub README rendering.
+- Do not use HTML, JavaScript or CSS that GitHub sanitizes or blocks.
+- Ensure the design works on desktop and mobile.
+
+IMPORTANT:
+
+- Generate complete README.md source code.
+- Generate all required SVG files and GitHub Actions workflow files separately.
+- Explain where each file should be placed.
+- Provide installation and setup instructions.
+- Do not invent projects, followers, achievements, coding statistics or social links.
+- Use placeholders for missing details.
+- Ensure animations are genuinely functional, not just static images.
+
+FINAL GOAL:
+
+My GitHub profile should resemble a futuristic developer portfolio dashboard created by an experienced software engineer, with professional visual quality and smooth animations.
